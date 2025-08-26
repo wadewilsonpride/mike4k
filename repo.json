@@ -1,0 +1,13 @@
+{
+  "name": "Mike4K",
+  "plugins": [
+    {
+      "name": "FanFilm4K",
+      "filename": "Fanfilm4k.cs3",
+      "version": "1.0.0",
+      "url": "https://github.com/USER/mike4k/raw/main/Fanfilm4k.cs3",
+      "description": "FanFilm4K plugin (український 4K контент)",
+      "language": "uk"
+    }
+  ]
+}
